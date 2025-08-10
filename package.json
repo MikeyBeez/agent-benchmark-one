@@ -1,0 +1,22 @@
+{
+  "name": "Agent Benchmark One",
+  "version": "1.0.0",
+  "description": "Frontier benchmarking system for AI agents using expert-level unsolved problems with empirical validation",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest src/tests/",
+    "validate": "node src/validate.js",
+    "report": "node src/report.js"
+  },
+  "keywords": ["ai", "benchmarking", "agents", "frontier-problems", "evaluation"],
+  "author": "Agent Benchmark One Project",
+  "license": "MIT",
+  "dependencies": {
+    "fs": "^0.0.1-security",
+    "path": "^0.12.7"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
